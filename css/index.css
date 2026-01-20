@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    background-image: url(../images/back-ground.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container .header{
+    color: white;
+    background-color: #09c;
+    text-align: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.member{
+    width: 300px;
+    background-color: #09c;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+
+.member img{
+    width: 100%;
+    height: 100%;
+    display: block;  
+    transform: scale(1);
+    transition-duration: 0.5s;
+    transition-delay: 1s;
+}
+.member:hover img{
+    transform: scale(1.2);
+}
+
+.member .layout{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(13, 82, 104, 0.644);
+    color: white;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    opacity: 0;
+    transition-duration: 1s;
+    transform:rotate(0deg);
+    overflow: hidden;
+}
+.member:hover .layout{
+    display: block;
+    opacity: 1;
+    transform: rotate(360deg);
+}
+
+.member .layout h2{
+    background-color:#345272;
+    padding-block: 10px;
+}   
+
+.member .layout p{
+    padding: 20px;
+}
+.member .layout h2,
+.member .layout p{
+    /* position: relative;
+    left: 100%;
+    top: 0; */
+    transform: translate(100%);
+}
+
+.member:hover .layout h2,
+.member:hover .layout p{
+    transform: translate(0%);
+    transition-delay: 2s;
+    transition-duration: 2s;
+}
+
+.member:hover .layout p{
+    transition-delay: 3s;
+}
+.container .card{
+    width: 300px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+.container .card img{
+    width: 100%;
+}
+
+.container .card .front{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    transition-duration: 2s;
+    transform: rotateY(0deg);
+
+}
+
+.container .card:hover .front{
+    transform: rotateY(180deg);
+
+}
+
+
+.container .card .back{
+    background-color: white;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    transition-duration: 2s;
+    transform: rotateY(180deg);
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container .box .back h2 {
+    background-color: #2a3f55;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    left: 100%;
+}
+
+.container .box .back p {
+    width: 90%;
+    position: relative;
+    left: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+} 
+
+.container .card:hover .back .h1{
+    transform: rotateY(360deg);
+    left: 0%;
+
+}
